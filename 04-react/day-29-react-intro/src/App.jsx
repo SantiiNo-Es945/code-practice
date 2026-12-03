@@ -12,6 +12,11 @@ function App() {
       <h1>Cocktail Search</h1>
       <input type="text" onChange={(event) => setName(event.target.value)} value = {name}/>
       <button onClick={search}>Search</button>
+      <ul>
+        {drinks.map((drink) =>(
+          <li key={drink.idDrink}>{drink.strDrink}</li>
+        ))}
+      </ul>
       <p>Found: {drinks.length}</p>
       <p>You typed: {name}</p>
     </div>
